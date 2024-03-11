@@ -15,6 +15,16 @@ app.register_blueprint(detail_page, url_prefix='/')
 app.register_blueprint(user_page, url_prefix='/')
 
 
+@app.route("/home")
+def home():
+    return render_template('home.html')
+
+
+@app.route("/index")
+def index():
+    return "success"
+
+
 if __name__ == '__main__':
     app.run(debug=True)
 
